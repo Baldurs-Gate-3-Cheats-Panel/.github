@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/f071cc330ca3fcd017704db6.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/fdbcb19cd5324248bd1d642f.svg" />
-    <img alt="Baldurs Gate 3 Cheats banner" src="https://designreadme.top/assets/fdbcb19cd5324248bd1d642f.svg" width="100%" />
-  </picture>
-</p>
 
 <div align="center">
 
